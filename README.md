@@ -295,10 +295,6 @@
      style="text-decoration:none;">
     <img src="https://images.credly.com/images/74e18558-da29-41a1-9850-fa73231327a0/image.png" width="90" alt="" />
   </a>
-  <a href="https://www.credly.com/org/isc2/badge/isc2-candidate" target="_blank" title="issued by ISC2 (2025)"
-     style="text-decoration:none;">
-    <img src="https://images.credly.com/images/9180921d-4a13-429e-9357-6f9706a554f0/image.png" width="90" alt="" />
-  </a>
   <a href="https://www.credly.com/org/servicenow-new/badge/micro-certification-welcome-to-servicenow" target="_blank" title="issued by ServiceNow (2025)"
      style="text-decoration:none;">
     <img src="https://images.credly.com/images/5a1dc59c-5961-40f6-88dd-3e6c366a3620/Credential_Badge_-_Micro-Cert_-_Welcome_to_ServiceNow.png" width="90" alt="" />
@@ -350,6 +346,10 @@
   <a href="https://www.credly.com/org/google-cloud/badge/the-basics-of-google-cloud-compute-skill-badge" target="_blank" title="issued by Google Cloud (2024)"
      style="text-decoration:none;">
     <img src="https://images.credly.com/images/7623fefd-ebbd-4d8f-a053-f41dca852d9e/image.png" width="90" alt="" />
+  </a>
+  <a href="https://www.credly.com/org/isc2/badge/isc2-candidate" target="_blank" title="issued by ISC2 (2025)"
+     style="text-decoration:none;">
+    <img src="https://images.credly.com/images/9180921d-4a13-429e-9357-6f9706a554f0/image.png" width="90" alt="" />
   </a>
   <a href="https://www.credly.com/org/opswat/badge/opswat-introduction-to-critical-infrastructure-protection-icip" target="_blank" title="issued by OPSWAT (2024)"
      style="text-decoration:none;">
