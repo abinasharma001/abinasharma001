@@ -287,7 +287,7 @@
      style="text-decoration:none;">
     <img src="https://images.credly.com/images/a9d0fe89-a11c-4266-8940-9eca7762b294/image.png" width="90" alt="" />
   </a>
-  <a href="https://www.credly.com/org/aviatrix/badge/multicloud-network-associate" target="_blank" title="issued by Aviatrix (2026)"
+  <a href="https://www.credly.com/org/aviatrix/badge/ace-associate" target="_blank" title="issued by Aviatrix (2026)"
      style="text-decoration:none;">
     <img src="https://images.credly.com/images/e3c001fd-161d-433a-a7a4-049556d6112d/blob" width="90" alt="" />
   </a>
